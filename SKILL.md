@@ -1,5 +1,6 @@
 ---
 name: harno
+license: MIT
 description: A library of design and movement ideas for calm, well made websites (artists, galleries, small shops, professional services), for pages that explain things (presentations, product maps, diagrams) and for design systems, with when to use each one, when not to, timings and how to build it. Use it when someone asks what would improve a page or a site, shares a video, link or screenshot with design ideas to study, or before designing or building animations, transitions, buttons, menus, forms or spacing for a website, a presentation, map or diagram, or a design system.
 ---
 

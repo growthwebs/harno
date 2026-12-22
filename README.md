@@ -31,4 +31,4 @@ For a project's team and its cloud sessions, `tools/copy.sh <project folder>` pu
 
 Start with [all the ideas](ideas/INDEX.md), then read [the rules](rules.md). What Claude does with them is in [the five jobs](jobs/): improve, design, build, study, and make a design system. The people whose work inspired the ideas are in [sources](sources.md).
 
-By Marino Pernía.
+By Marino Pernía. MIT licence: see [LICENSE](LICENSE).
