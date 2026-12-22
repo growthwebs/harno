@@ -31,6 +31,7 @@ Read the file of the job before you start. If the person named a job when callin
 | `jobs/` | How to do each job |
 | `project-page.md` | The shape of a project's own Harno page |
 | `examples/` | Working examples |
+| `tools/copy.sh` | Makes a copy for a project, or a zip for Claude chat (only in the library) |
 | `sources.md` | Where the ideas come from |
 
 ## The project's own page
@@ -63,7 +64,7 @@ Only the owner of the library changes it: ideas, labels, rules. To know which on
 git -C "$(realpath "<folder of this skill>")" rev-parse --show-toplevel
 ```
 
-If it prints this folder itself, this is the library: change it only after the owner agrees, then commit, and push when the owner says so. Anything else is a copy (inside a project, uploaded to Claude chat, or with no git): never change it. New ideas and label suggestions go in the Inbox of the project's page, and the owner moves them into the library.
+If it prints this folder itself, this is the library: change it only after the owner agrees, then commit, and push when the owner says so. Anything else is a copy (inside a project, uploaded to Claude chat, or with no git), and it has a `FROM.md` that says so: never change it. New ideas and label suggestions go in the Inbox of the project's page, or, with no project, in your answer for the person to send to the owner. The owner moves them into the library.
 
 ## Labels
 

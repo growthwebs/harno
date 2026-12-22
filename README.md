@@ -16,6 +16,17 @@ It has an opinion. Every idea has a label, and some are there only to say "we kn
 - "How should I draw this process?"
 - "Make a design system from this code."
 
+## How to install it
+
+In Claude Code, on your computer:
+
+```bash
+git clone <this repository> ~/Projects/harno
+ln -s ~/Projects/harno ~/.claude/skills/harno
+```
+
+For a project's team and its cloud sessions, `tools/copy.sh <project folder>` puts a copy in the project. For Claude chat, `tools/copy.sh --zip` makes `dist/harno.zip` to upload under Customize, Skills.
+
 ## What is inside
 
 Start with [all the ideas](ideas/INDEX.md), then read [the rules](rules.md). What Claude does with them is in [the five jobs](jobs/): improve, design, build, study, and make a design system. The people whose work inspired the ideas are in [sources](sources.md).
