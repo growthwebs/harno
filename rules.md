@@ -19,7 +19,7 @@ True on every site, before choosing any idea.
 4. **Never make people wait.** The first screen shows at once. No logo screens, no invented loading.
 5. **Once is enough.** Things that appear while scrolling do it once.
 6. **One thing at a time.** Two movements never compete for attention.
-7. **Anything that moves by itself for more than 5 seconds can be paused,** on a phone too.
+7. **Anything that moves by itself for more than 5 seconds can be paused,** on a phone too. Stopping while the mouse is over it is not enough, because phones have no mouse. On a phone it goes round once and rests, or it has a pause button where it covers nothing important.
 
 ## For everyone
 

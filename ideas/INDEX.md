@@ -2,7 +2,7 @@
 
 Every idea has a label. Start with the ones under **Use it**.
 
-## Use it (39)
+## Use it (43)
 
 Works on almost any calm, well made site or page.
 
@@ -29,6 +29,10 @@ Works on almost any calm, well made site or page.
 | [One starting line](one-margin.md) | Everything starts at the same distance from the edge. | 1 |
 | [Equal space inside boxes](equal-padding.md) | The space inside a box is the same on all sides, and in all boxes. | 1 |
 | [Room for thumbs](thumb-room.md) | Buttons are tall enough for a thumb, with space between them. | 1 |
+| [A few, then all](few-then-all.md) | On a phone, each group shows a few items and "View all 9" opens the rest in place. | 1 |
+| [A way onward at the end](way-onward.md) | Every page ends by leading to its sister page or to the next item. | 1 |
+| [The picture opens to its gallery](picture-opens-gallery.md) | A click on the main picture opens all its pictures on a dark screen. | 1 |
+| [One special moment, the rest still](one-special-moment.md) | One movement that happens once on a page; everything else stays still. | 1 |
 | [One drawing, one point](one-drawing-one-point.md) | Each drawing shows one thing, and one sentence under its title says what. | 1 |
 | [A limit per drawing](drawing-limit.md) | At most 6 boxes, 12 arrows and one frame. Over that, it becomes two drawings. | 1 |
 | [Each line means one thing](lines-by-meaning.md) | Every kind of line or arrow has one meaning, and a legend says which. | 1 |
@@ -48,7 +52,7 @@ Works on almost any calm, well made site or page.
 | [What is still open, at the end](still-open-list.md) | The brand book ends with what is not decided yet, and who decides. | 1 |
 | [Rules out of code comments](rules-out-of-comments.md) | A design rule that only lives in a code comment is copied into the system. | 1 |
 
-## Only for some sites (11)
+## Only for some sites (13)
 
 Good, but only where it makes sense: mostly in shops, on big pages that keep changing, and in products with a team.
 
@@ -60,6 +64,8 @@ Good, but only where it makes sense: mostly in shops, on big pages that keep cha
 | [List that reorders in front of you](moving-sort.md) | When the order changes, each item moves to its new place. | 1 |
 | [Undo in the same place](undo-in-place.md) | When you delete something, it leaves with a movement, and a short message lets you undo. | 1 |
 | [A calm empty state](empty-state.md) | When the last item goes, the message for "nothing here" takes its place softly. | 1 |
+| [A label beside the picture](label-beside-picture.md) | The words go on a small label, not white words over a darkened picture. | 1 |
+| [See it at its real size](real-size.md) | The item hangs on a wall at its true size, in a photo with a known scale. | 1 |
 | [Three facts under each drawing](three-facts.md) | What the person sees, what is kept and how long it takes, in plain words. | 1 |
 | [Built from one data file](built-from-data.md) | A page that keeps changing is written by a small program from one data file. | 1 |
 | [A picture of the product until it changes](picture-until-it-changes.md) | A card shows the real product until that part is redrawn. | 1 |
@@ -82,7 +88,7 @@ Good ideas, mostly for apps.
 | [Toolbar next to the text](floating-toolbar.md) | When you select text, the tools appear right above it. | 1 |
 | [Selection that stacks](stacked-selection.md) | When you drag several files, they gather in one stack with a number. | 1 |
 
-## Not our style (5)
+## Not our style (6)
 
 We know it and we choose not to use it.
 
@@ -92,6 +98,7 @@ We know it and we choose not to use it.
 | [Mouse spotlight](mouse-spotlight.md) | A soft light follows the mouse across a dark card. | 1 |
 | [Numbers that count up](number-counter.md) | A number runs from zero to its value. | 2 |
 | [Little celebration](confetti.md) | A few particles jump out when a task is finished. | 1 |
+| [A picture that zooms as you scroll](scroll-zoom.md) | The picture grows while you scroll, instead of the page moving. | 1 |
 | [Small capitals over titles, words joined by dots](small-capitals-and-dots.md) | A small line in capitals above each title, and words strung together with dots. | 1 |
 
 Seen = in how many of the studied sources it appears. When several people recommend the same thing, look at it first.

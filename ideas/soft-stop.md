@@ -21,9 +21,11 @@ Things start fast and slow down gently at the end, instead of moving at one cons
 
 - The video compares both at 700 ms, so the only difference is the curve.
 - A good curve to start with: `cubic-bezier(0.22, 1, 0.36, 1)`.
+- Sister sites share the curve and change only the speeds. The busier one is a little faster, and they still feel like family.
 
 **How to build it.** One shared curve per site, used everywhere. No bounce on a calm site.
 
 ## Seen in
 
 - Five motion fixes (ale.uiux)
+- Our own work on two sister sites
