@@ -18,6 +18,6 @@ It has an opinion. Every idea has a label, and some are there only to say "we kn
 
 ## What is inside
 
-Start with [all the ideas](ideas/INDEX.md), then read [the rules](rules.md). The people whose work inspired the ideas are in [sources](sources.md).
+Start with [all the ideas](ideas/INDEX.md), then read [the rules](rules.md). What Claude does with them is in [the five jobs](jobs/): improve, design, build, study, and make a design system. The people whose work inspired the ideas are in [sources](sources.md).
 
 By Marino Pernía.
